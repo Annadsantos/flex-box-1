@@ -19,8 +19,6 @@ h1 {
     margin: auto;
     background-color: antiquewhite;
     border: solid 2px #212427;
-    flex-direction: row;
-
     display: flex;
     justify-content: flex-start;
     align-items: flex-start;
